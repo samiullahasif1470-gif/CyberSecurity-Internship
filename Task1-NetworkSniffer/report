@@ -1,0 +1,19 @@
+1. Title
+Basic Network Sniffer
+Cyber Security Internship
+2. Objective
+To develop a basic network sniffer that captures network packets and displays packet information using Python.
+3. Tools Used
+Python
+VS Code
+Scapy
+GitHub
+Npcap
+4. Working
+Captures packets
+Reads IP layer
+Displays source and destination IP
+Displays protocol
+Counts packets
+6. Conclusion
+This project demonstrates the basic concepts of packet sniffing and network traffic analysis using Python and Scapy.
